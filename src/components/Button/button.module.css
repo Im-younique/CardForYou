@@ -1,0 +1,22 @@
+.primary {
+  background-color: var(--color-main);
+  color: white;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.primary:hover {
+  background-color: var(--color-main-hover);
+  transform: translateY(-1px);
+}
+
+.primary:active {
+  background-color: var(--color-main-active);
+  transform: translateY(0);
+}

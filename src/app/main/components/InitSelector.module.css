@@ -1,0 +1,9 @@
+@media (max-width: 768px) {
+  .temp {
+    width: 80%;
+    button {
+      width: 100%;
+      height: auto;
+    }
+  }
+}

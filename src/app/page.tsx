@@ -1,5 +1,12 @@
-import styles from "./page.module.css";
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
 
-export default function Home() {
-  return <div className={styles.page}></div>;
+export default function Root() {
+  const router = useRouter();
+
+  useEffect(() => {
+    router.replace("/main");
+  }, [router]);
+
+  return null;
 }

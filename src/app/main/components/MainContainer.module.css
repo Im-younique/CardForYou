@@ -1,0 +1,17 @@
+.maincontainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .maincontainer {
+    flex-direction: column;
+  }
+
+  /* .maincontainer button {
+    width: 90%;
+    margin-bottom: 1rem;
+  } */
+}
