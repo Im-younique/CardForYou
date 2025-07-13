@@ -1,0 +1,10 @@
+.fabBox {
+  display: flex;
+  padding: 4px 8px;
+  border: 1px dotted black;
+  cursor: pointer;
+
+  input {
+    display: none;
+  }
+}
