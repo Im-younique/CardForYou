@@ -1,0 +1,13 @@
+.fab_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  gap: 2rem;
+}
+
+.submit_area {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
