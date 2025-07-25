@@ -1,0 +1,130 @@
+.selectableCard {
+  position: relative;
+  display: flex;
+  width: 200px;
+  height: 100px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: border-color 0.2s;
+  perspective: 1000px;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.selected {
+  border: 2px solid var(--color-main);
+}
+
+.selectableCard.flipped {
+  transform: rotate3D(1, 0, 0, 180deg);
+}
+
+.cardFace {
+  align-self: center;
+  backface-visibility: hidden;
+}
+
+.hidden {
+  display: none;
+}
+
+.front {
+  z-index: 2;
+  backface-visibility: hidden;
+}
+
+.back {
+  transform: rotate3d(1, 0, 0, 180deg);
+  backface-visibility: hidden;
+}
+
+.mobileAccordion {
+  display: none;
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.selectableCard:hover .switcher {
+  opacity: 1;
+}
+
+.switcher {
+  opacity: 0;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  align-self: center;
+  flex: 1;
+  justify-items: flex-end;
+  transition: opacity 0.3s ease;
+}
+
+.icon_on_pc {
+  display: block;
+}
+
+.icon_on_mobile {
+  display: none;
+}
+
+.amountInputWrapper {
+  align-self: center;
+}
+
+/* Added styles for amount input */
+.amountInput {
+  all: unset;
+  font-size: 1.25rem;
+  font-weight: 500;
+  width: 80%;
+  text-align: right;
+  padding-right: 0.25rem;
+  color: #333;
+  background-color: transparent;
+  border-bottom: 2px solid var(--color-main);
+}
+
+.amountInput::placeholder {
+  color: #aaa;
+}
+.amountInput:focus {
+  outline: none;
+  border-color: var(--color-main);
+}
+
+.amountInput:focus + .switcher {
+  opacity: 1;
+}
+
+/* 모바일 화면에서는 뒤집기 숨기고 아코디언만 보이게 처리 */
+@media (max-width: 768px) {
+  .cardFace {
+    display: none;
+  }
+
+  .mobileAccordion {
+    display: none !important;
+  }
+
+  .mobileAccordion.expanded {
+    display: block !important;
+  }
+
+  .expanded {
+    display: block;
+  }
+
+  .icon_on_pc {
+    display: none;
+  }
+
+  .icon_on_mobile {
+    display: block;
+  }
+}

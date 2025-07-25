@@ -1,0 +1,21 @@
+.sectionWrapper {
+  margin-bottom: 1rem;
+}
+
+.cl_wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.25rem;
+}
+
+.submitWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+  .cl_wrapper {
+    grid-template-columns: 1fr;
+  }
+}
