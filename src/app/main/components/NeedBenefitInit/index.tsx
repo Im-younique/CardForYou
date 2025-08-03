@@ -11,10 +11,15 @@ import { BENEFIT } from "@/constants/benfits";
 import formatNumberWithComma from "@/utils/formatNumberWithComma";
 
 import type { BenefitForm } from "@/types/benefits";
+import type { CONTAINER_STEP } from "@/types/mainContainer";
 
 import styles from "./NeedBenefit.module.css";
 
-export default function NeedBenefitInit() {
+export default function NeedBenefitInit({
+  setStep,
+}: {
+  setStep: React.Dispatch<React.SetStateAction<CONTAINER_STEP>>;
+}) {
   const { register, control, setValue, handleSubmit, getValues } = useForm<{
     cardType: "all" | "credit" | "check";
     benefits: BenefitForm[];
@@ -60,6 +65,7 @@ export default function NeedBenefitInit() {
 
   const onSubmit = async (data: unknown) => {
     console.log(data);
+    setStep("WAITING_RECOMMENDATION");
   };
 
   return (

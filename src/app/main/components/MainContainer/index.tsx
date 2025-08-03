@@ -18,9 +18,12 @@ export default function MainContainer(
       case "INIT":
         return <InitSelector setStep={setStep} />;
       case "CONSUMTION_INIT":
-        return <ConsumtionInit />;
+        return <ConsumtionInit setStep={setStep} />;
       case "NEED_BENEFIT_INIT":
-        return <NeedBenefitInit />;
+        return <NeedBenefitInit setStep={setStep} />;
+      case "WAITING_RECOMMENDATION":
+      default:
+        return <></>;
     }
   }, [step]);
 

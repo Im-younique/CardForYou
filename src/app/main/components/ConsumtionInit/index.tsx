@@ -5,15 +5,23 @@ import { FileAttachBox, Button } from "@/components";
 
 import consumptionFormExcelDownload from "@/app/utils/downloadExcel";
 
+import type { CONTAINER_STEP } from "@/types/mainContainer";
+
 import styles from "./ConsumtionInit.module.css";
 
-export default function ConsumtionInit() {
+export default function ConsumtionInit({
+  setStep,
+}: {
+  setStep: React.Dispatch<React.SetStateAction<CONTAINER_STEP>>;
+}) {
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const formData = new FormData(e.currentTarget);
     const response = await axios.post("/api/consumption", formData);
 
     console.log(response);
+
+    setStep("WAITING_RECOMMENDATION");
   };
 
   return (

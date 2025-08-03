@@ -6,14 +6,19 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "embed": "tsx scripts/embedCardData.ts"
   },
   "dependencies": {
+    "@langchain/openai": "^0.6.3",
     "@vercel/blob": "^1.1.1",
     "axios": "^1.10.0",
+    "csv-parse": "^6.1.0",
     "dotenv": "^17.1.0",
+    "langchain": "^0.3.30",
     "lucide-react": "^0.525.0",
     "next": "15.3.5",
+    "openai": "^5.10.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.60.0"
@@ -25,6 +30,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.3.5",
-    "typescript": "^5"
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
   }
 }
