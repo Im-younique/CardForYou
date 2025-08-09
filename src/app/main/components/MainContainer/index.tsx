@@ -2,7 +2,12 @@
 
 import { useState, useMemo } from "react";
 
-import { InitSelector, ConsumtionInit, NeedBenefitInit } from "../";
+import {
+  InitSelector,
+  ConsumtionInit,
+  NeedBenefitInit,
+  WaitingSpinner,
+} from "../";
 
 import type { CONTAINER_STEP } from "@/types/mainContainer";
 
@@ -22,6 +27,7 @@ export default function MainContainer(
       case "NEED_BENEFIT_INIT":
         return <NeedBenefitInit setStep={setStep} />;
       case "WAITING_RECOMMENDATION":
+        return <WaitingSpinner />;
       default:
         return <></>;
     }
